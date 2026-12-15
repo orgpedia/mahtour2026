@@ -2,7 +2,7 @@
  "dept": "mahtour2026",
  "grs": 27,
  "set_aside": 0,
- "date": "2026-12-13",
+ "date": "2026-12-15",
  "run": {
   "listed": 27,
   "to_read": 27,
@@ -10,6 +10,9 @@
   "set_aside": 0,
   "failed": 0,
   "excluded": 0,
+  "in_part": 0,
+  "unread_grs": 0,
+  "unread_pages": 0,
   "not_read": 0
  },
  "numbers": {
